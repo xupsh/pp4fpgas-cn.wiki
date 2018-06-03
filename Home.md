@@ -13,3 +13,5 @@
 | 09 Video System                         | 胡博   | Done     |              |          |
 | 10 Sorting Algorithms                   | 王芝斌 |          |              |          |
 | 11 Huffman Encoding                     | 杨勇   |          |              |          |
+| 词汇表                                  | 李彦晔 |          |              |          |
+| 参考文献                                | 李彦晔 |          |              |          |
