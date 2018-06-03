@@ -18,3 +18,4 @@
 | 11 Huffman Encoding                    | 杨勇                                       |          |              |          |
 | 词汇表                                 | 李彦晔[@Zaoldyeckk](github.com/Zaoldyeckk) |          |              |          |
 | 参考文献                               | 李彦晔[@Zaoldyeckk](github.com/Zaoldyeckk) |          |              |          |
+| 翻译规范                               | 胡成龙[@sonnyhcl](github.com/sonnyhcl)     | Done     | Done         | Done     |
