@@ -1,4 +1,6 @@
 ## 任务分工
+> 翻译统筹:胡成龙[@sonnyhcl](github.com/sonnyhcl)
+
 | 章节                                    | 译者                                       | 个人进度 | Pull Request | 网页预览 |
 | --------------------------------------- | ------------------------------------------ | -------- | ------------ | -------- |
 | 00 Preface                              | 李彦晔[@Zaoldyeckk](github.com/Zaoldyeckk) | Done     | Done         | Done     |
@@ -13,6 +15,5 @@
 | 09 Video System                         | 胡博                                       | Done     |              |          |
 | 10 Sorting Algorithms                   | 王芝斌[@WangZhibin](github.com/WangZhibin) |          |              |          |
 | 11 Huffman Encoding                     | 杨勇                                       |          |              |          |
-| 词汇表                                  | 李彦晔                                     |          |              |          |
-| 参考文献                                | 李彦晔                                     |          |              |          |
-| 翻译统筹                                | 胡成龙[@sonnyhcl](github.com/sonnyhcl)     |          |              |          |
+| 词汇表                                  | 李彦晔[@Zaoldyeckk](github.com/Zaoldyeckk) |          |              |          |
+| 参考文献                                | 李彦晔[@Zaoldyeckk](github.com/Zaoldyeckk) |          |              |          |
