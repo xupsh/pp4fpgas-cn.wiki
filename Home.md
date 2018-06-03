@@ -2,7 +2,7 @@
 | 章节                                    | 译者   | 个人进度 | Pull Request | 网页预览 |
 | --------------------------------------- | ------ | -------- | ------------ | -------- |
 | 00 Preface                              | 李彦晔 | Done     | Done         | Done     |
-| 01 Introduction                         | 李彦晔 | Done     |              |          |
+| 01 Introduction                         | 李彦晔 |          |              |          |
 | 02 Finite Impulse Response(FIR) Filters | 曹越   |          |              |          |
 | 03 CORDIC                               | 曹越   |          |              |          |
 | 04 Discrete Fourier Transform           | 陈雯   |          |              |          |
