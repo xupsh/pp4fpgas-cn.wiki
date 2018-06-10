@@ -5,7 +5,7 @@
 | -------------------------------------- | ------------------------------------------ | ---- | ------------ | -------- |
 | README                                 | [@sonnyhcl](github.com/sonnyhcl)     | Done | Done         | Done     |
 | 00 Preface                             | [@Zaoldyeckk](github.com/Zaoldyeckk) | Done | Done         | Done     |
-| 01 Introduction                        | [@Zaoldyeckk](github.com/Zaoldyeckk) |      |              |          |
+| 01 Introduction                        | [@Zaoldyeckk](github.com/Zaoldyeckk) | Done | Done         | Done   |
 | 02 FIR Filters                         | 曹越                                       |      |              |          |
 | 03 CORDIC                              | 曹越                                       |      |              |          |
 | 04 Discrete Fourier Transform          | [@vickyiii](github.com/vickyiii)       |      |              |          |
