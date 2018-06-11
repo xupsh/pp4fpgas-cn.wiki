@@ -13,7 +13,7 @@
 | 06 Sparse Matrix Vector Multiplication | [@jianxin251](github.com/jianxin251)   |      |              |          |
 | 07 Matrix Multiplication               | 吴彦北                                     |      |              |          |
 | 08 Prefix Sum and Histogram            | 吴彦北                                     |      |              |          |
-| 09 Video System                        | [@jianxin251](github.com/jianxin251)   | Done |              |          |
+| 09 Video System                        | [@jianxin251](github.com/jianxin251)   | Done |       Done        |   debuging       |
 | 10 Sorting Algorithms                  | [@WangZhibin](github.com/WangZhibin) |      |              |          |
 | 11 Huffman Encoding                    | 杨勇                                       |      |              |          |
 | 词汇表                                 | [@Zaoldyeckk](github.com/Zaoldyeckk) |      |              |          |
