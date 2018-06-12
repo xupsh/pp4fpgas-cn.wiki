@@ -11,8 +11,8 @@
 | 04 Discrete Fourier Transform          | [@vickyiii](github.com/vickyiii)       |      |              |          |
 | 05 Fast Fourier Transform              | [@vickyiii](github.com/vickyiii)       |      |              |          |
 | 06 Sparse Matrix Vector Multiplication | [@jianxin251](github.com/jianxin251)   |      |              |          |
-| 07 Matrix Multiplication               | 吴彦北                                     |      |              |          |
-| 08 Prefix Sum and Histogram            | 吴彦北                                     |      |              |          |
+| 07 Matrix Multiplication               | [@wuyanbei24](github.com/wuyanbei24)                                     |      |              |          |
+| 08 Prefix Sum and Histogram            | [@wuyanbei24](github.com/wuyanbei24)                                     |      |              |          |
 | 09 Video System                        | [@jianxin251](github.com/jianxin251)   | Done |       Done        |   debuging       |
 | 10 Sorting Algorithms                  | [@WangZhibin](github.com/WangZhibin) |      |              |          |
 | 11 Huffman Encoding                    | 杨勇                                       |      |              |          |
