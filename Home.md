@@ -8,7 +8,7 @@
 | 01 Introduction                        | [@Zaoldyeckk](github.com/Zaoldyeckk) | Done | Done         | Done     |
 | 02 FIR Filters                         | 曹越                                 |      |              |          |
 | 03 CORDIC                              | 曹越                                 |      |              |          |
-| 04 Discrete Fourier Transform          | [@vickyiii](github.com/vickyiii)     | Done | reviewing    |          |
+| 04 Discrete Fourier Transform          | [@vickyiii](github.com/vickyiii)     | Done | Done    |   Done       |
 | 05 Fast Fourier Transform              | [@vickyiii](github.com/vickyiii)     |      |              |          |
 | 06 Sparse Matrix Vector Multiplication | [@jianxin251](github.com/jianxin251) |      |              |          |
 | 07 Matrix Multiplication               | [@wuyanbei24](github.com/wuyanbei24) |      |              |          |
