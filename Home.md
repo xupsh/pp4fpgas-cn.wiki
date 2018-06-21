@@ -10,7 +10,7 @@
 | 03 CORDIC                              | [@onlypinocchio](github.com/onlypinocchio)                                   |      |              |      |
 | 04 Discrete Fourier Transform          | [@vickyiii](github.com/vickyiii)     | Done | Done         | Done |
 | 05 Fast Fourier Transform              | [@vickyiii](github.com/vickyiii)     |      |              |      |
-| 06 Sparse Matrix Vector Multiplication | [@jianxin251](github.com/jianxin251) |      |              |      |
+| 06 Sparse Matrix Vector Multiplication | [@wuyanbei24](github.com/wuyanbei24) | Done      |Done               |   Done    |
 | 07 Matrix Multiplication               | [@wuyanbei24](github.com/wuyanbei24) |      |              |      |
 | 08 Prefix Sum and Histogram            | [@wuyanbei24](github.com/wuyanbei24) |      |              |      |
 | 09 Video System                        | [@jianxin251](github.com/jianxin251) | Done | Done         | Done |
