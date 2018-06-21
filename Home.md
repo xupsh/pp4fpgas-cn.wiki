@@ -6,8 +6,8 @@
 | README                                 | [@sonnyhcl](github.com/sonnyhcl)     | Done | Done         | Done |
 | 00 Preface                             | [@Zaoldyeckk](github.com/Zaoldyeckk) | Done | Done         | Done |
 | 01 Introduction                        | [@Zaoldyeckk](github.com/Zaoldyeckk) | Done | Done         | Done |
-| 02 FIR Filters                         | 曹越                                   | Done | reviewing    |      |
-| 03 CORDIC                              | 曹越                                   |      |              |      |
+| 02 FIR Filters                         | [@onlypinocchio](github.com/onlypinocchio)                                   | Done | reviewing    |      |
+| 03 CORDIC                              | @onlypinocchio](github.com/onlypinocchio)                                   |      |              |      |
 | 04 Discrete Fourier Transform          | [@vickyiii](github.com/vickyiii)     | Done | Done         | Done |
 | 05 Fast Fourier Transform              | [@vickyiii](github.com/vickyiii)     |      |              |      |
 | 06 Sparse Matrix Vector Multiplication | [@jianxin251](github.com/jianxin251) |      |              |      |
