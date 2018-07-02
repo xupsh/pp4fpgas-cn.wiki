@@ -3,8 +3,8 @@
 
 | 章节                                   | 译者                                       | 进度  | Pull Request | 网页预览 | pynq工程 |
 | -------------------------------------- | ------------------------------------------ | ----- | ------------ | -------- | -------- |
-| README                                 | [@sonnyhcl](github.com/sonnyhcl)           | Done  | Done         | Done     |          |
-| 00 Preface                             | [@Zaoldyeckk](github.com/Zaoldyeckk)       | Done  | Done         | Done     |          |
+| README                                 | [@sonnyhcl](github.com/sonnyhcl)           | Done  | Done         | Done     | 无       |
+| 00 Preface                             | [@Zaoldyeckk](github.com/Zaoldyeckk)       | Done  | Done         | Done     | 无       |
 | 01 Introduction                        | [@Zaoldyeckk](github.com/Zaoldyeckk)       | Done  | Done         | Done     |          |
 | 02 FIR Filters                         | [@onlypinocchio](github.com/onlypinocchio) | Done  | reviewing    |          |          |
 | 03 CORDIC                              | [@onlypinocchio](github.com/onlypinocchio) |       |              |          |          |
