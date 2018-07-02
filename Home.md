@@ -16,6 +16,6 @@
 | 09 Video System                        | [@jianxin251](github.com/jianxin251)       | Done  | Done         | Done     |          |
 | 10 Sorting Algorithms                  | [@WangZhibin](github.com/WangZhibin)       | Done  | reviewing    |          |          |
 | 11 Huffman Encoding                    | 杨勇                                       | doing |              |          |          |
-| 词汇表                                 | [@Zaoldyeckk](github.com/Zaoldyeckk)       | Done  | reviewing    |          |          |
+| 词汇表                                 | [@Zaoldyeckk](github.com/Zaoldyeckk)       | Done  | Done         | Done     |          |
 | 参考文献                               | [@Zaoldyeckk](github.com/Zaoldyeckk)       | Done  | Done         | Done     |          |
 | 排版约定                               | [@sonnyhcl](github.com/sonnyhcl)           | Done  | Done         | Done     |          |
