@@ -9,7 +9,7 @@
 | 02 FIR Filters                         | [@onlypinocchio](github.com/onlypinocchio) | Done  | reviewing    |          |          |
 | 03 CORDIC                              | [@onlypinocchio](github.com/onlypinocchio) |       |              |          |          |
 | 04 Discrete Fourier Transform          | [@vickyiii](github.com/vickyiii)           | Done  | Done         | Done     |          |
-| 05 Fast Fourier Transform              | [@vickyiii](github.com/vickyiii)           |       |              |          |          |
+| 05 Fast Fourier Transform              | [@vickyiii](github.com/vickyiii)           | doing |              |          |          |
 | 06 Sparse Matrix Vector Multiplication | [@wuyanbei24](github.com/wuyanbei24)       | Done  | Done         | Done     |          |
 | 07 Matrix Multiplication               | [@wuyanbei24](github.com/wuyanbei24)       |       |              |          |          |
 | 08 Prefix Sum and Histogram            | [@wuyanbei24](github.com/wuyanbei24)       | Done  | reviewing    |          |          |
