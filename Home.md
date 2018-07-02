@@ -15,7 +15,7 @@
 | 08 Prefix Sum and Histogram            | [@wuyanbei24](github.com/wuyanbei24) |  Done     |  reviewing            |      |
 | 09 Video System                        | [@jianxin251](github.com/jianxin251) | Done | Done         | Done |
 | 10 Sorting Algorithms                  | [@WangZhibin](github.com/WangZhibin) | Done | reviewing    |      |
-| 11 Huffman Encoding                    | 杨勇                                   |      |              |      |
+| 11 Huffman Encoding                    | 杨勇                                   | doing     |              |      |
 | 词汇表                                    | [@Zaoldyeckk](github.com/Zaoldyeckk) | Done | reviewing    |      |
-| 参考文献                                   | [@Zaoldyeckk](github.com/Zaoldyeckk) |      |              |      |
+| 参考文献                                   | [@Zaoldyeckk](github.com/Zaoldyeckk) | Done      |Done               |     Done  |
 | 排版约定                                   | [@sonnyhcl](github.com/sonnyhcl)     | Done | Done         | Done |
