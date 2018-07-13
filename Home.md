@@ -12,7 +12,7 @@
 | 05 Fast Fourier Transform              | [@vickyiii](github.com/vickyiii)           | Done     | Done               | Done              |          |
 | 06 Sparse Matrix Vector Multiplication | [@wuyanbei24](github.com/wuyanbei24)       | Done     | Done      | Done     |          |
 | 07 Matrix Multiplication               | [@wuyanbei24](github.com/wuyanbei24)       |          |           |          |          |
-| 08 Prefix Sum and Histogram            | [@wuyanbei24](github.com/wuyanbei24)       | Done     | reviewing |          |          |
+| 08 Prefix Sum and Histogram            | [@wuyanbei24](github.com/wuyanbei24)       | Done     | Done     | Done              |          |
 | 09 Video System                        | [@jianxin251](github.com/jianxin251)       | Done     | Done      | Done     |          |
 | 10 Sorting Algorithms                  | [@WangZhibin](github.com/WangZhibin)       | Done     | Done     | Done              |          |
 | 11 Huffman Encoding                    | [rowen800](https://github.com/rowen800)         | Done     |  reviewing          |          |          |
