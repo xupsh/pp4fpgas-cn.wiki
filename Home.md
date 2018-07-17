@@ -7,7 +7,7 @@
 | 00 Preface                             | [@Zaoldyeckk](https://github.com/Zaoldyeckk)       | Done     | Done      | Done     | 无       |
 | 01 Introduction                        | [@Zaoldyeckk](https://github.com/Zaoldyeckk)       | Done     | Done      | Done     |          |
 | 02 FIR Filters                         | [@onlypinocchio](https://github.com/onlypinocchio) | Done     | Done     |   Done            |          |
-| 03 CORDIC                              | [@onlypinocchio](https://github.com/onlypinocchio) | will submit next week         |           |          |          |
+| 03 CORDIC                              | [@onlypinocchio](https://github.com/onlypinocchio) | Done     | reviewing           |          |          |
 | 04 Discrete Fourier Transform          | [@vickyiii](https://github.com/vickyiii)           | Done     | Done      | Done     |          |
 | 05 Fast Fourier Transform              | [@vickyiii](https://github.com/vickyiii)           | Done     | Done               | Done              |          |
 | 06 Sparse Matrix Vector Multiplication | [@wuyanbei24](https://www.github.com/wuyanbei24)       | Done     | Done      | Done     |          |
