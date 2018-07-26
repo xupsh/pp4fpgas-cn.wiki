@@ -18,7 +18,7 @@ README                                 | [@sonnyhcl](https://github.com/sonnyhcl
 08 Prefix Sum and Histogram            | [@jianxin251](https://github.com/jianxin251)       |
 09 Video System                        | [@jianxin251](https://github.com/jianxin251)       |
 10 Sorting Algorithms                  | [@WangZhibin](https://github.com/WangZhibin)       |
-11 Huffman Encoding                    | [rowen800](https://github.com/rowen800)            |
+11 Huffman Encoding                    | [@rowen800](https://github.com/rowen800)           |
 词汇表                                    | [@Zaoldyeckk](https://github.com/Zaoldyeckk)       |
 参考文献                                   | [@Zaoldyeckk](https://github.com/Zaoldyeckk)       |
 排版约定                                   | [@sonnyhcl](https://github.com/sonnyhcl)           |
@@ -39,7 +39,7 @@ README                                 | [@sonnyhcl](https://github.com/sonnyhcl
 08 Prefix Sum and Histogram            | [@jianxin251](https://github.com/jianxin251)       | Done | Done      | Done |
 09 Video System                        | [@jianxin251](https://github.com/jianxin251)       | Done | Done      | Done |
 10 Sorting Algorithms                  | [@WangZhibin](https://github.com/WangZhibin)       | Done | Done      | Done |
-11 Huffman Encoding                    | [rowen800](https://github.com/rowen800)            | Done | reviewing |      |
+11 Huffman Encoding                    | [@rowen800](https://github.com/rowen800)           | Done | reviewing |      |
 词汇表                                    | [@Zaoldyeckk](https://github.com/Zaoldyeckk)       | Done | Done      | Done |
 参考文献                                   | [@Zaoldyeckk](https://github.com/Zaoldyeckk)       | Done | Done      | Done |
 排版约定                                   | [@sonnyhcl](https://github.com/sonnyhcl)           | Done | Done      | Done
